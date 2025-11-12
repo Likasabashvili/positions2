@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: #a8e490;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: -1;
+}
+
+.left {
+  position: absolute;
+  left: -50px;
+  top: 40px;
+  width: 250px;
+  height: 350px;
+  background: #7ed957;
+  border-radius: 20px;
+}
+
+.apple {
+  position: absolute;
+  top: 30px;
+  left: -40px;
+  width: 270px;
+}
+
+.apple-row {
+  position: absolute;
+  bottom: 25px;
+  left: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.apple-row img {
+  width: 45px;
+  height: 45px;
+  border: 2px solid black;
+  background-color: white;
+}
+.small {
+  height: 50px;
+  width: 50px;
+  border: 1px solid black;
+}
+.right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 55%;
+  height: 100%;
+  padding: 30px;
+}
+
+.right h2 {
+  font-size: 22px;
+  color: #222;
+}
+
+.code {
+  font-size: 13px;
+  color: #888;
+}
+
+.price {
+  color: #e53935;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.price span {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h4 {
+  font-size: 14px;
+  margin-top: 10px;
+  opacity: 0.5;
+}
+
+.colors {
+  position: relative;
+  margin: 10px 0 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.colors span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.benefits {
+  position: relative;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+button {
+  position: absolute;
+  bottom: 25px;
+  left: 30px;
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 150px;
+  height: 40px;
+}
+
+button:hover {
+  background: #c62828;
+}
